@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fhlmi
-  version: "1.11.3"
+  version: "1.12.0"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fhlmi-${{ version }}.tar.gz
-  sha256: 7ce81c74fbeda48b900d5ff96cb8360356155043dbbae07b99ab924b088ec01c
+  sha256: e0ccb7ada1ca5998b0949183b7c7a38974f4165eb25324d603e6b25adc823254
 
 build:
   number: 0
@@ -32,7 +32,7 @@ requirements:
     - coredis >=3.0.1
     - fhaviary >=0.14.0
     - limits >=4.8
-    - litellm >=1.83.9,<=1.84.1
+    - litellm >=1.109.0
     - pydantic >=2.0,<3.dev0,>=2.10.1
     - tiktoken >=0.4.0
     - tenacity
