@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fhlmi
-  version: "1.11.3"
+  version: "1.12.1"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fhlmi-${{ version }}.tar.gz
-  sha256: 7ce81c74fbeda48b900d5ff96cb8360356155043dbbae07b99ab924b088ec01c
+  sha256: 39e429ee60345c7b3488a2fc22cb85bcbec28f61e404882a1dfda59152b186b8
 
 build:
   number: 0
